@@ -217,7 +217,7 @@ kbd {
   gap: 64px;
   align-items: center;
   min-height: min(calc(100vh - 64px), 720px);
-  padding: 32px 0 64px;
+  padding-block: 32px 64px;
 }
 
 .hero h1 {
@@ -794,7 +794,7 @@ textarea:hover {
   .hero {
     min-height: 0;
     max-height: none;
-    padding: 48px 0 64px;
+    padding-block: 48px 64px;
   }
   .hero h1 {
     font-size: 40px;
