@@ -1,0 +1,149 @@
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#f4f5f7, #17181b);
+  --surface: light-dark(#ffffff, #212226);
+  --text: light-dark(#1d1f23, #e6e7ea);
+  --muted: light-dark(#5d626b, #a2a6ae);
+  --border: light-dark(#e1e3e8, #34363c);
+  --accent: light-dark(#3a68cf, #8cb0f5);
+  --on-accent: light-dark(#ffffff, #10192e);
+  --link: light-dark(#2f5dc4, #9dbcf7);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 1rem/1.6 system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+a {
+  color: var(--link);
+}
+
+a:focus-visible,
+button:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+header,
+main,
+footer {
+  max-width: 46rem;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding-top: 1.25rem;
+}
+
+header img {
+  width: 2rem;
+  height: 2rem;
+}
+
+header a {
+  color: var(--text);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+header nav {
+  margin-left: auto;
+  display: flex;
+  gap: 1rem;
+}
+
+header nav a {
+  font-weight: 400;
+  color: var(--muted);
+}
+
+main {
+  padding-top: 1.5rem;
+  padding-bottom: 2rem;
+}
+
+h1 {
+  font-size: 1.9rem;
+  line-height: 1.25;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+  padding: 1.25rem 1.5rem;
+  margin: 1rem 0;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.button {
+  display: inline-block;
+  font: inherit;
+  font-weight: 600;
+  padding: 0.55rem 1.1rem;
+  border-radius: 0.5rem;
+  border: 1px solid var(--accent);
+  background: var(--accent);
+  color: var(--on-accent);
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.features {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr));
+  gap: 0.75rem;
+}
+
+.features li {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 0.6rem;
+  padding: 0.75rem 1rem;
+}
+
+.features strong {
+  display: block;
+}
+
+textarea {
+  width: 100%;
+  font: inherit;
+  padding: 0.6rem;
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.form-end {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-top: 0.75rem;
+}
+
+footer {
+  padding-bottom: 2rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+}

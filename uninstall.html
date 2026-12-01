@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Sorry to see you go · Stowaway</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="icon-128.png">
+</head>
+<body>
+  <header>
+    <img src="icon-128.png" alt="">
+    <a href="./">Stowaway</a>
+  </header>
+  <main>
+    <div class="card">
+      <h1>Sorry to see you go</h1>
+      <!-- Sent to the Stowaway feedback Google Form; Google shows its own "answer recorded" page. -->
+      <form action="https://docs.google.com/forms/d/e/1FAIpQLSfAeagV4NcOzeTxZrsrQ-vXY9Tg50NaoAg2XbWz8e6sKzdwYQ/formResponse" method="post">
+        <label for="reason">What made you uninstall Stowaway?</label>
+        <textarea id="reason" name="entry.1519017798" rows="5" required placeholder="It didn't save my pinned tabs"></textarea>
+        <input type="hidden" id="version" name="entry.151385641" value="">
+        <div class="form-end">
+          <span class="muted">Optional. We only receive what you type and the version number. Collected with Google Forms (<a href="privacy.html">privacy policy</a>).</span>
+          <button class="button" type="submit">Send</button>
+        </div>
+      </form>
+    </div>
+    <p class="muted">Your saved tabs were removed together with the extension. Removed it by mistake? <a href="https://chromewebstore.google.com/detail/hampcbnkhdaekmmhjjjlmfailofjhjbf">Add Stowaway again</a> (an exported backup file can be imported again).</p>
+  </main>
+  <script>
+    // The extension opens this page as uninstall.html?v=0.0.3; only a plain version number is kept.
+    const v = new URLSearchParams(location.search).get('v') || '';
+    if (/^\d+(\.\d+){0,3}$/.test(v)) document.getElementById('version').value = v;
+  </script>
+</body>
+</html>
