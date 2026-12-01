@@ -4,41 +4,65 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Support · Stowaway</title>
+  <meta name="description" content="Help with Stowaway, the free Chrome extension that saves and restores tabs.">
+  <link rel="preload" href="fonts/plus-jakarta-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
   <link rel="icon" href="icon-128.png">
 </head>
 <body>
-  <header>
-    <img src="icon-128.png" alt="">
-    <a href="./">Stowaway</a>
-    <nav><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+  <header class="wrap nav">
+    <a class="brand" href="./"><img src="icon-128.png" alt="">Stowaway</a>
+    <nav class="nav-links" aria-label="Site"><a href="./#features">Features</a><a href="./#privacy">Privacy</a><a href="support.html" aria-current="page">Support</a></nav>
+    <a class="btn btn-primary btn-small" href="https://chromewebstore.google.com/detail/hampcbnkhdaekmmhjjjlmfailofjhjbf">Add to Chrome</a>
   </header>
-  <main>
-    <h1>Support</h1>
-    <p>Questions, a problem, or an idea? Email <a href="mailto:univa.apps@gmail.com?subject=Stowaway">univa.apps@gmail.com</a>. It helps to mention your Stowaway version, which Chrome shows on <code>chrome://extensions</code>.</p>
 
-    <h2>Common questions</h2>
-    <div class="card">
-      <strong>I can't see the Stowaway icon.</strong>
-      <p class="muted">Click the puzzle piece at the top right of Chrome, then the pin next to Stowaway.</p>
+  <main class="page">
+    <h1>Support</h1>
+    <p class="lede">Answers to the questions people ask most, and a person to write to when they are not enough.</p>
+
+    <div class="card contact">
+      <div>
+        <strong>Write to us</strong>
+        <span class="mono">Mention your Stowaway version, shown on chrome://extensions</span>
+      </div>
+      <a class="btn btn-quiet" href="mailto:univa.apps@gmail.com?subject=Stowaway">univa.apps@gmail.com</a>
     </div>
-    <div class="card">
-      <strong>Some tabs were not saved.</strong>
-      <p class="muted">Pinned tabs and pages such as <code>chrome://</code> or other extensions' pages stay open on purpose. Only web pages (http and https) are saved.</p>
-    </div>
-    <div class="card">
-      <strong>I deleted something by mistake.</strong>
-      <p class="muted">Use Undo in the message that appears, or go to Backups and data and restore an earlier restore point. One is made every day and kept for a week.</p>
-    </div>
-    <div class="card">
-      <strong>How do I move my list to another computer?</strong>
-      <p class="muted">Backups and data → Export JSON (full backup). On the other computer, install Stowaway and import that file. Stowaway does not sync on its own.</p>
-    </div>
-    <div class="card">
-      <strong>How do I change the language?</strong>
-      <p class="muted">Stowaway follows Chrome's language. Change it in Chrome's settings under Languages.</p>
+
+    <div class="faq">
+      <h2>Common questions</h2>
+      <details>
+        <summary>I can't see the Stowaway icon</summary>
+        <p>Click the puzzle piece at the top right of Chrome, then the pin next to Stowaway. The icon then stays in the toolbar.</p>
+      </details>
+      <details>
+        <summary>Some tabs were not saved</summary>
+        <p>Pinned tabs and pages such as <code>chrome://</code> or other extensions' pages stay open on purpose. Only web pages (http and https) are saved.</p>
+      </details>
+      <details>
+        <summary>I deleted something by mistake</summary>
+        <p>Use Undo in the message that appears. For older changes, open Backups and data and restore an earlier restore point. One is made every day and kept for a week.</p>
+      </details>
+      <details>
+        <summary>How do I move my list to another computer?</summary>
+        <p>Open Backups and data and choose Export JSON (full backup). On the other computer, install Stowaway and import that file. Stowaway does not sync on its own.</p>
+      </details>
+      <details>
+        <summary>How do I change the language?</summary>
+        <p>Stowaway follows Chrome's language. Change it in Chrome's settings under Languages, then restart Chrome.</p>
+      </details>
+      <details>
+        <summary>Does Stowaway save memory like a tab suspender?</summary>
+        <p>Stowaway closes the tabs it saves, and restored tabs load only when you look at them. It does not suspend tabs that are still open.</p>
+      </details>
     </div>
   </main>
-  <footer>Stowaway by Univa · <a href="support.html">Support</a> · <a href="privacy.html">Privacy policy</a></footer>
+
+  <footer>
+    <div class="wrap">
+      <a class="brand" href="./"><img src="icon-128.png" alt="">Stowaway</a>
+      <span>by Univa</span>
+      <nav aria-label="Footer"><a href="support.html">Support</a><a href="privacy.html">Privacy policy</a></nav>
+    </div>
+  </footer>
 </body>
 </html>

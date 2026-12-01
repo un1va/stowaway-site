@@ -4,48 +4,60 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy policy · Stowaway</title>
+  <meta name="description" content="What Stowaway stores, where it stays, and what it never sends.">
+  <link rel="preload" href="fonts/plus-jakarta-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
   <link rel="icon" href="icon-128.png">
 </head>
 <body>
-  <header>
-    <img src="icon-128.png" alt="">
-    <a href="./">Stowaway</a>
-    <nav><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+  <header class="wrap nav">
+    <a class="brand" href="./"><img src="icon-128.png" alt="">Stowaway</a>
+    <nav class="nav-links" aria-label="Site"><a href="./#features">Features</a><a href="./#privacy">Privacy</a><a href="support.html">Support</a></nav>
+    <a class="btn btn-primary btn-small" href="https://chromewebstore.google.com/detail/hampcbnkhdaekmmhjjjlmfailofjhjbf">Add to Chrome</a>
   </header>
-  <main>
+
+  <main class="page">
+    <h1>Privacy policy</h1>
     <!-- Generated from docs/store/privacy-policy.md in the extension's repository. -->
-    <h1>Stowaway privacy policy</h1>
-    <p><em>Last updated: 1 December 2026. Publisher: Univa. Contact: <a href="mailto:univa.apps@gmail.com">univa.apps@gmail.com</a>.</em></p>
-    <p>Stowaway ("Stowaway: Save &amp; Restore Tabs | Tab Manager") saves the tabs you choose into a list on your own computer. This page explains, in plain words, what that means for your data.</p>
-    <h2>The short version</h2>
-    <ul><li>Everything Stowaway stores stays <strong>on your computer</strong>, inside your browser.</li><li>Stowaway does <strong>not</strong> send anything to the publisher or to anyone else. It makes no network requests, has no accounts, no analytics, no advertising and no tracking.</li><li>You can export or delete your data at any time.</li></ul>
-    <h2>What Stowaway stores</h2>
-    <p>When you save tabs, Stowaway stores, for each tab: its web address (URL), its title, and when you saved it. It also stores the names and order of your groups, your settings (for example text size and colours), and automatic backup copies of your list ("restore points").</p>
-    <p>This data is kept in the browser's local storage for the extension (IndexedDB). It is not sent anywhere, and Stowaway does not use Chrome's sync storage, so the list stays in the browser profile on this computer. Web addresses and titles can reveal what you browse, so treat the list, and any file you export from it, as private.</p>
-    <h2>Why Stowaway needs access to your tabs</h2>
-    <p>To save your tabs, Stowaway uses Chrome's "tabs" permission to read the title and address of the tabs in your window, close them after they are saved, and open them again when you restore. Chrome describes this as "read your browsing history". Stowaway only reads the tabs when you ask it to save (by clicking its icon, using its right-click menu, or using a keyboard shortcut you set). It uses this information only to show you your saved list.</p>
-    <p>The other permissions are used for: keeping the list on your computer (storage and unlimited storage), showing site icons from Chrome's local copy (favicon), the right-click menu (context menus), and the automatic daily backup copy (alarms). "Downloads" is optional and explained below.</p>
-    <h2>Website icons</h2>
-    <p>The list shows each site's icon. These come from Chrome's own local copy through its <code>_favicon</code> feature. Stowaway does not load icons from the internet.</p>
-    <h2>Backup files</h2>
-    <p>If you turn on "Also save a backup file once a day", Stowaway asks Chrome for the optional "downloads" permission and writes a file to a <code>Stowaway</code> folder inside your Downloads folder. The file stays on your computer. This option is off by default, and Stowaway never deletes old backup files. If you export your list yourself (JSON, web page or text), the file is also saved only on your computer.</p>
-    <h2>No sharing, no selling</h2>
-    <p>The publisher cannot see your data and has nothing to share. Stowaway does not sell or transfer your data to anyone, does not use it for advertising, and does not use it to decide anything about you (for example creditworthiness or lending). It does not load or run code from the internet. If you send an exported file to someone, that is your choice.</p>
-    <p>The use of information received from Chrome's APIs will follow the Chrome Web Store User Data Policy, including its Limited Use requirements.</p>
-    <h2>Links Stowaway opens, and the uninstall question</h2>
-    <p>Stowaway opens a web page only as an ordinary browser tab you can see, never in the background:</p>
-    <ul><li><strong>Write a review</strong> (shown after you have used Stowaway for a while) opens Stowaway's page on the Chrome Web Store.</li><li><strong>After you remove Stowaway</strong>, Chrome opens a short page on Stowaway's website asking one optional question: what made you uninstall it. The only thing Stowaway puts in that page's address is its version number (for example 0.0.3). Nothing about your tabs or your list is included.</li></ul>
-    <p>If you choose to answer, your answer is collected with <strong>Google Forms</strong>, which is subject to <a href="https://policies.google.com/privacy">Google's privacy policy</a>. The form does not ask for your name or email address and does not require signing in; the publisher sees only the text you typed, the version number, and the time it was sent. You can close the page without answering.</p>
-    <h2>Removing your data</h2>
-    <ul><li>Delete tabs or groups inside Stowaway (they go to the trash first and can be restored).</li><li>Removing the extension from Chrome deletes the data Stowaway stored in the browser. Files you exported or that the backup feature wrote to Downloads are yours and stay until you delete them.</li></ul>
-    <h2>Children</h2>
-    <p>Stowaway does not collect any personal information from anyone, including children.</p>
-    <h2>Changes</h2>
-    <p>If this policy changes, the new version will be published at the same address with a new date. A change that involved collecting any data would also be described in the store listing.</p>
-    <h2>Contact</h2>
-    <p>Questions about this policy: <a href="mailto:univa.apps@gmail.com">univa.apps@gmail.com</a></p>
+    <div class="prose">
+      <p><em>Last updated: 1 December 2026. Publisher: Univa. Contact: <a href="mailto:univa.apps@gmail.com">univa.apps@gmail.com</a>.</em></p>
+      <p>Stowaway ("Stowaway: Save &amp; Restore Tabs | Tab Manager") saves the tabs you choose into a list on your own computer. This page explains, in plain words, what that means for your data.</p>
+      <h2>The short version</h2>
+      <ul><li>Everything Stowaway stores stays <strong>on your computer</strong>, inside your browser.</li><li>Stowaway does <strong>not</strong> send anything to the publisher or to anyone else. It makes no network requests, has no accounts, no analytics, no advertising and no tracking.</li><li>You can export or delete your data at any time.</li></ul>
+      <h2>What Stowaway stores</h2>
+      <p>When you save tabs, Stowaway stores, for each tab: its web address (URL), its title, and when you saved it. It also stores the names and order of your groups, your settings (for example text size and colours), and automatic backup copies of your list ("restore points").</p>
+      <p>This data is kept in the browser's local storage for the extension (IndexedDB). It is not sent anywhere, and Stowaway does not use Chrome's sync storage, so the list stays in the browser profile on this computer. Web addresses and titles can reveal what you browse, so treat the list, and any file you export from it, as private.</p>
+      <h2>Why Stowaway needs access to your tabs</h2>
+      <p>To save your tabs, Stowaway uses Chrome's "tabs" permission to read the title and address of the tabs in your window, close them after they are saved, and open them again when you restore. Chrome describes this as "read your browsing history". Stowaway only reads the tabs when you ask it to save (by clicking its icon, using its right-click menu, or using a keyboard shortcut you set). It uses this information only to show you your saved list.</p>
+      <p>The other permissions are used for: keeping the list on your computer (storage and unlimited storage), showing site icons from Chrome's local copy (favicon), the right-click menu (context menus), and the automatic daily backup copy (alarms). "Downloads" is optional and explained below.</p>
+      <h2>Website icons</h2>
+      <p>The list shows each site's icon. These come from Chrome's own local copy through its <code>_favicon</code> feature. Stowaway does not load icons from the internet.</p>
+      <h2>Backup files</h2>
+      <p>If you turn on "Also save a backup file once a day", Stowaway asks Chrome for the optional "downloads" permission and writes a file to a <code>Stowaway</code> folder inside your Downloads folder. The file stays on your computer. This option is off by default, and Stowaway never deletes old backup files. If you export your list yourself (JSON, web page or text), the file is also saved only on your computer.</p>
+      <h2>No sharing, no selling</h2>
+      <p>The publisher cannot see your data and has nothing to share. Stowaway does not sell or transfer your data to anyone, does not use it for advertising, and does not use it to decide anything about you (for example creditworthiness or lending). It does not load or run code from the internet. If you send an exported file to someone, that is your choice.</p>
+      <p>The use of information received from Chrome's APIs will follow the Chrome Web Store User Data Policy, including its Limited Use requirements.</p>
+      <h2>Links Stowaway opens, and the uninstall question</h2>
+      <p>Stowaway opens a web page only as an ordinary browser tab you can see, never in the background:</p>
+      <ul><li><strong>Write a review</strong> (shown after you have used Stowaway for a while) opens Stowaway's page on the Chrome Web Store.</li><li><strong>After you remove Stowaway</strong>, Chrome opens a short page on Stowaway's website asking one optional question: what made you uninstall it. The only thing Stowaway puts in that page's address is its version number (for example 0.0.3). Nothing about your tabs or your list is included.</li></ul>
+      <p>If you choose to answer, your answer is collected with <strong>Google Forms</strong>, which is subject to <a href="https://policies.google.com/privacy">Google's privacy policy</a>. The form does not ask for your name or email address and does not require signing in; the publisher sees only the text you typed, the version number, and the time it was sent. You can close the page without answering.</p>
+      <h2>Removing your data</h2>
+      <ul><li>Delete tabs or groups inside Stowaway (they go to the trash first and can be restored).</li><li>Removing the extension from Chrome deletes the data Stowaway stored in the browser. Files you exported or that the backup feature wrote to Downloads are yours and stay until you delete them.</li></ul>
+      <h2>Children</h2>
+      <p>Stowaway does not collect any personal information from anyone, including children.</p>
+      <h2>Changes</h2>
+      <p>If this policy changes, the new version will be published at the same address with a new date. A change that involved collecting any data would also be described in the store listing.</p>
+      <h2>Contact</h2>
+      <p>Questions about this policy: <a href="mailto:univa.apps@gmail.com">univa.apps@gmail.com</a></p>
+    </div>
   </main>
-  <footer>Stowaway by Univa · <a href="support.html">Support</a> · <a href="privacy.html">Privacy policy</a></footer>
+
+  <footer>
+    <div class="wrap">
+      <a class="brand" href="./"><img src="icon-128.png" alt="">Stowaway</a>
+      <span>by Univa</span>
+      <nav aria-label="Footer"><a href="support.html">Support</a><a href="privacy.html">Privacy policy</a></nav>
+    </div>
+  </footer>
 </body>
 </html>

@@ -6,35 +6,168 @@
   <title>Stowaway: save and restore tabs in Chrome</title>
   <meta name="description" content="Too many tabs? Save a whole window in one click, search your saved tabs and restore them later. Private, offline, no account. Free Chrome extension.">
   <link rel="canonical" href="https://un1va.github.io/stowaway-site/">
+  <meta name="theme-color" content="#3a68cf">
+  <link rel="preload" href="fonts/plus-jakarta-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
   <link rel="icon" href="icon-128.png">
 </head>
 <body>
-  <header>
-    <img src="icon-128.png" alt="">
-    <a href="./">Stowaway</a>
-    <nav><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+  <header class="wrap nav">
+    <a class="brand" href="./"><img src="icon-128.png" alt="">Stowaway</a>
+    <nav class="nav-links" aria-label="Site"><a href="#features">Features</a><a href="#privacy">Privacy</a><a href="support.html">Support</a></nav>
+    <a class="btn btn-primary btn-small" href="https://chromewebstore.google.com/detail/hampcbnkhdaekmmhjjjlmfailofjhjbf">Add to Chrome</a>
   </header>
+
   <main>
-    <h1>Too many tabs? Put them away, and get them back when you need them.</h1>
-    <p>Stowaway saves the tabs in a window into a tidy, searchable list and closes them. Open one tab, a group, or everything again whenever you like. Free, with no account, and everything stays on your computer.</p>
-    <p><a class="button" href="https://chromewebstore.google.com/detail/hampcbnkhdaekmmhjjjlmfailofjhjbf">Add to Chrome, it's free</a></p>
-    <ul class="features">
-      <li><strong>Save a window</strong><span class="muted">One click on the icon, or Alt+Shift+S.</span></li>
-      <li><strong>Save just some tabs</strong><span class="muted">This tab, the tabs to the right, or the selected ones.</span></li>
-      <li><strong>Search</strong><span class="muted">Find any saved tab by title or address.</span></li>
-      <li><strong>Organize</strong><span class="muted">Rename groups, drag tabs, pin a group to the top.</span></li>
-      <li><strong>Restore</strong><span class="muted">Tabs load only when you look at them.</span></li>
-      <li><strong>Undo</strong><span class="muted">Saved by mistake? Bring the tabs right back.</span></li>
-      <li><strong>Restore points</strong><span class="muted">A daily backup, kept for a week.</span></li>
-      <li><strong>Export and import</strong><span class="muted">JSON, web page, or plain text.</span></li>
-    </ul>
-    <div class="card">
-      <strong>Private by design.</strong>
-      <span class="muted">Stowaway makes no network requests. It has no accounts, analytics or ads. Your list never leaves your browser.</span>
+    <div class="wrap hero">
+      <div class="hero-copy">
+        <h1>Close forty tabs. Lose none of them</h1>
+        <p class="lede">Stowaway saves a whole Chrome window into a searchable list on your computer, closes the tabs, and opens them again whenever you ask. Free, with no account.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/hampcbnkhdaekmmhjjjlmfailofjhjbf">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+            Add to Chrome
+          </a>
+          <a class="btn btn-quiet" href="#features">See what it does</a>
+        </div>
+        <p class="mono">Free · works offline · 6 languages</p>
+      </div>
+
+      <div class="preview" role="img" aria-label="A Chrome window with many tabs, and the Stowaway list where those tabs were saved in two named groups">
+        <div class="window">
+          <div class="tabstrip" aria-hidden="true">
+            <span class="dots"><i></i><i></i><i></i></span>
+            <span class="tab on"><span class="ico" style="background:#2b7a78">W</span></span>
+            <span class="tab"><span class="ico" style="background:#d9822b">F</span></span>
+            <span class="tab"><span class="ico" style="background:#3a68cf">M</span></span>
+            <span class="tab"><span class="ico" style="background:#c2410c">T</span></span>
+            <span class="tab"><span class="ico" style="background:#6d28d9">L</span></span>
+            <span class="tab"><span class="ico" style="background:#0f766e">B</span></span>
+            <span class="tab"><span class="ico" style="background:#b91c1c">R</span></span>
+            <span class="tab"><span class="ico" style="background:#ca8a04">C</span></span>
+            <span class="tab"><span class="ico" style="background:#4d7c0f">G</span></span>
+            <span class="tab"><span class="ico" style="background:#be185d">S</span></span>
+            <span class="tab"><span class="ico" style="background:#1d4ed8">D</span></span>
+            <span class="tab"><span class="ico" style="background:#57534e">N</span></span>
+          </div>
+          <div class="stowed">
+            <aside aria-hidden="true">
+              <p class="brand"><img src="icon-128.png" alt="">Stowaway</p>
+              <div class="side-item on">Saved tabs <span class="mono">10</span></div>
+              <div class="side-item">Backups</div>
+              <div class="side-item">Settings</div>
+            </aside>
+            <main aria-hidden="true">
+              <div class="notice">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+                Saved 6 tabs
+                <span class="mono">Undo save</span>
+              </div>
+              <div class="search">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+                Search saved tabs
+                <kbd>/</kbd>
+              </div>
+              <div class="group">
+                <div class="group-head"><strong>Lisbon in May</strong><span class="mono">6 tabs · stowed 14:02</span></div>
+                <div class="row"><span class="ico" style="background:#2b7a78">W</span><span>Lisbon travel guide</span><span class="host">wikivoyage.org</span></div>
+                <div class="row"><span class="ico" style="background:#d9822b">F</span><span>Flights to Lisbon, 14 to 19 May</span><span class="host">flights.example</span></div>
+                <div class="row"><span class="ico" style="background:#3a68cf">M</span><span>Alfama walking route</span><span class="host">maps.example</span></div>
+                <div class="row"><span class="ico" style="background:#c2410c">T</span><span>Tram 28 timetable</span><span class="host">carris.pt</span></div>
+              </div>
+              <div class="group">
+                <div class="group-head"><strong>Reading for later</strong><span class="mono">4 tabs · stowed Mon 09:12</span></div>
+                <div class="row"><span class="ico" style="background:#6d28d9">L</span><span>How libraries choose what to keep</span><span class="host">longreads.example</span></div>
+                <div class="row"><span class="ico" style="background:#0f766e">B</span><span>Slow cooker chickpea curry</span><span class="host">bbcgoodfood.com</span></div>
+              </div>
+            </main>
+          </div>
+        </div>
+      </div>
     </div>
-    <p class="muted">Available in English, Español, Deutsch, Français, 日本語 and Português (Brasil).</p>
+
+    <section id="features">
+      <div class="wrap section-head">
+        <div>
+          <h2>Everything you need, nothing that watches you</h2>
+          <p>One click puts the window away. A search box finds any page again. Restore points keep a copy of the whole list every day, so a mistake is never final.</p>
+        </div>
+        <ul class="features">
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/></svg>
+            <strong>Save a window</strong><span>Click the icon, or press <kbd>Alt</kbd> <kbd>Shift</kbd> <kbd>S</kbd></span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3H5a2 2 0 0 0-2 2v4M15 3h4a2 2 0 0 1 2 2v4M9 21H5a2 2 0 0 1-2-2v-4M15 21h4a2 2 0 0 0 2-2v-4"/></svg>
+            <strong>Save just some tabs</strong><span>Right-click: this tab, the tabs to the right, or the selected ones</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <strong>Search</strong><span>Find any saved tab by title or address</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 17v5M9 10.8V5h6v5.8l2 2.2v2H7v-2z"/></svg>
+            <strong>Organize</strong><span>Rename groups, drag tabs between them, pin a group to the top</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
+            <strong>Restore</strong><span>One tab, a group or everything. Tabs load only when you look at them</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 14 4 9l5-5"/><path d="M4 9h11a5 5 0 0 1 0 10h-3"/></svg>
+            <strong>Undo</strong><span>Saved by mistake? The message after saving brings the tabs back</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            <strong>Restore points</strong><span>A copy of the whole list every day, kept for a week</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M5 21h14"/></svg>
+            <strong>Export and import</strong><span>JSON, web page or plain text. Paste a list of links to bring it in</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="privacy">
+      <div class="wrap section-head">
+        <div>
+          <h2>Your list stays on this computer</h2>
+          <p>Web addresses can say a lot about you, so Stowaway keeps them in your browser and nowhere else. There is nothing to sign up for and nothing to sync.</p>
+          <ul class="languages" aria-label="Languages">
+            <li><img src="flags/gb.svg" alt="">English</li>
+            <li lang="es"><img src="flags/es.svg" alt="">Español</li>
+            <li lang="de"><img src="flags/de.svg" alt="">Deutsch</li>
+            <li lang="fr"><img src="flags/fr.svg" alt="">Français</li>
+            <li lang="ja"><img src="flags/jp.svg" alt="">日本語</li>
+            <li lang="pt-BR"><img src="flags/br.svg" alt="">Português (Brasil)</li>
+          </ul>
+        </div>
+        <dl class="manifest">
+          <div><dt>Network requests</dt><dd>0</dd></div>
+          <div><dt>Accounts</dt><dd>none</dd></div>
+          <div><dt>Analytics and ads</dt><dd>none</dd></div>
+          <div><dt>Where the list lives</dt><dd>this browser</dd></div>
+          <div><dt>Price</dt><dd>free</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="closing">
+      <div class="wrap">
+        <h2>Give your tab bar some room</h2>
+        <p>Install Stowaway, pin its icon, and put your first window away.</p>
+        <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/hampcbnkhdaekmmhjjjlmfailofjhjbf">Add to Chrome</a>
+      </div>
+    </section>
   </main>
-  <footer>Stowaway by Univa · <a href="support.html">Support</a> · <a href="privacy.html">Privacy policy</a></footer>
+
+  <footer>
+    <div class="wrap">
+      <a class="brand" href="./"><img src="icon-128.png" alt="">Stowaway</a>
+      <span>by Univa</span>
+      <nav aria-label="Footer"><a href="support.html">Support</a><a href="privacy.html">Privacy policy</a></nav>
+    </div>
+  </footer>
 </body>
 </html>
