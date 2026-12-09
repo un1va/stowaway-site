@@ -1,5 +1,7 @@
 # Stowaway website
 
+[![Stowaway Tab Manager on SaaSHub](badges/saashub-approved.png)](https://www.saashub.com/stowaway-tab-manager)
+
 The public website for [Stowaway](https://chromewebstore.google.com/detail/hampcbnkhdaekmmhjjjlmfailofjhjbf), a free Chrome extension that saves the tabs in a window into a searchable list on your own computer, closes them, and opens them again when you ask.
 
 Live at **https://un1va.github.io/stowaway-site/**
@@ -31,6 +33,7 @@ The site lives in its own public repository so it can use GitHub Pages for free,
 - **Uninstall feedback:** the extension opens `uninstall.html?v=<version>`, and only the version number goes in the address. The form posts straight to a Google Form, with the answer in `entry.1519017798` and the version in `entry.151385641`. No name or email is asked for, and nobody has to sign in.
 - **Privacy policy:** `privacy.html` is generated from `docs/store/privacy-policy.md` in the extension repository. Change the Markdown there first, then regenerate this page, so the two never disagree.
 - **Font:** Plus Jakarta Sans is served from `fonts/`, so visitors' browsers never contact Google Fonts. It is licensed under the SIL Open Font License (`fonts/OFL.txt`).
+- **Directory badges:** the footer badges (SaaSHub, and later others) are saved in `badges/` rather than loaded from the directories' servers, for the same reason as the font.
 - **Flags:** the small flags in `flags/` are simple hand-drawn SVGs, shared with the extension's language setting.
 
 ## Making changes
