@@ -624,7 +624,7 @@ footer a:hover {
   color: var(--text);
 }
 
-/* Directory badges (SaaSHub, AlternativeTo...): add one <a><img width="150"></a> per listing */
+/* Directory badges (SaaSHub, AlternativeTo...): add one <a><img src="badges/..." width="150"></a> per listing, image saved in badges/ */
 footer .badges {
   display: flex;
   flex-wrap: wrap;
